@@ -22,7 +22,7 @@ Finalmente, se requiere crear un archivo `local.properties` en la carpeta `root`
 
 1. Crear una carpeta donde se hará el desarrollo del proyecto.
 2. En consola, ir hacia la carpeta
-3. Ejecutar el comando `https://github.com/belisariops/ATK.git`
+3. Ejecutar el comando `git clone https://github.com/belisariops/ATK.git`
 
 ## Importación del proyecto (Eclipse IDE)
 
