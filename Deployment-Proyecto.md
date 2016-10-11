@@ -18,6 +18,12 @@ Finalmente, se requiere crear un archivo `local.properties` en la carpeta `root`
 
 *Nota:* Cambiar `/opt/android-sdk/` por el lugar donde fue instalado Android SDK.
 
+## Clone del proyecto
+
+1. Crear una carpeta donde se hará el desarrollo del proyecto.
+2. En consola, ir hacia la carpeta
+3. Ejecutar el comando `https://github.com/belisariops/ATK.git`
+
 ## Importación del proyecto (Eclipse IDE)
 
 En el Workspace elegido, importar el proyecto como Gradle Project. El proceso es (casi) automático, por lo que solo hay que hacer Next hasta que Eclipse descargue los JAR de Gradle.
