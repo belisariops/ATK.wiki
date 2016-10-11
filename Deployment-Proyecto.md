@@ -24,7 +24,7 @@ Finalmente, se requiere crear un archivo `local.properties` en la carpeta `root`
 2. En consola, ir hacia la carpeta
 3. Instalar git
 4. Ejecutar el comando: git init 
-5. Ejecutar el comando: git remote add origin https://github.com/belisariops/ATK.git
+5. Ejecutar el comando: git remote add origin https://github.com/belisariops/ATK
 6. Ejecutar el comando: git pull origin master
 
 ## Importación del proyecto (Eclipse IDE)
