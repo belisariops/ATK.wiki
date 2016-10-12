@@ -14,8 +14,10 @@ Para instalar el proyecto se requiere tener Android SDK (https://developer.andro
 
 Al descargarlo, se requiere seleccionar
 
-Android SDK Build-tools Rev. 23.0.1
-Android 6.0 (API 23) > SDK Platform
+* Android SDK Build-tools Rev. 23.0.1
+* Android 6.0 (API 23) > SDK Platform
+
+*Nota:* Desactivar todos los demás.
 
 ## Descarga del proyecto
 
@@ -37,6 +39,7 @@ Antes de intentar correr el proyecto, se requiere crear un archivo `local.proper
 2. Hacer `Next` a la pantalla de bienvenida, y escribir el *root* del proyecto. 
 
 Ej.: Project root directory = `/home/user/workspace/ATK`
+
 3. Hacer `Next` > `Next` hasta que Gradle descargue los paquetes y habilite el botón de `Finish`.
 4. Hacer click en `Finish`.
 
