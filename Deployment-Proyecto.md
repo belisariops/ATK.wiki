@@ -16,11 +16,8 @@ Al descargarlo, se requiere seleccionar
 
 Android SDK Build-tools Rev. 23.0.1
 Android 6.0 (API 23) > SDK Platform
-Finalmente, se requiere crear un archivo `local.properties` en la carpeta `root` del proyecto, con el siguiente contenido: `sdk.dir=/opt/android-sdk`
 
-*Nota:* Cambiar `/opt/android-sdk/` por el lugar donde fue instalado Android SDK.
-
-## Clone del proyecto
+## Descarga del proyecto
 
 1. Crear una carpeta donde se hará el desarrollo del proyecto.
 2. En consola, ir hacia la carpeta creada.
@@ -34,4 +31,13 @@ En el Workspace elegido, importar el proyecto como Gradle Project. El proceso es
 
 ## Configuración del proyecto (Eclipse IDE)
 
-Para poder correr DesktopLauncher.java donde aparece el main del proyecto, se debe ir a Run > Run Configurations, y en la sección Arguments hay que poner un Working Directory distinto, para este caso, `$ROOT_DE_ATK/android/assets`.
+Antes de intentar correr el proyecto, se requiere crear un archivo `local.properties` en la carpeta `root` del proyecto, con el siguiente contenido: `sdk.dir=/opt/android-sdk`
+
+*Nota:* Cambiar `/opt/android-sdk/` por el lugar donde fue instalado Android SDK.
+
+## Ejecución del proyecto (Eclipse IDE)
+
+1. En el sub-proyecto `ATK-Desktop` ir a `src` > `cl.makinolas.atk.desktop` > `DesktopLauncher.java`.
+2. Intentar correrlo con `Click Derecho` > `Run as` > `Java Application` (va a fallar, pero creará un Launcher)
+3. Volver a hacer `Click Derecho` > `Run as` , pero aquí ingresar a `Run Configurations`.
+4. En el `DesktopLauncher` creado, en la sección Arguments hay que poner un Working Directory distinto, para este caso, `$ROOT_DE_ATK/android/assets`.
