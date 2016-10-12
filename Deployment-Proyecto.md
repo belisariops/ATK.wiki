@@ -25,15 +25,20 @@ Android 6.0 (API 23) > SDK Platform
 4. Ejecutar el comando: `git remote add origin https://github.com/belisariops/ATK`
 5. Ejecutar el comando: `git pull origin master`
 
-## Importación del proyecto (Eclipse IDE)
-
-En el Workspace elegido, importar el proyecto como Gradle Project. El proceso es (casi) automático, por lo que solo hay que hacer Next hasta que Eclipse descargue los JAR de Gradle.
-
 ## Configuración del proyecto (Eclipse IDE)
 
-Antes de intentar correr el proyecto, se requiere crear un archivo `local.properties` en la carpeta `root` del proyecto, con el siguiente contenido: `sdk.dir=/opt/android-sdk`
+Antes de intentar correr el proyecto, se requiere crear un archivo `local.properties` en la carpeta `root` que tendrá el proyecto, con el siguiente contenido: `sdk.dir=/opt/android-sdk`
 
 *Nota:* Cambiar `/opt/android-sdk/` por el lugar donde fue instalado Android SDK.
+
+## Importación del proyecto (Eclipse IDE)
+
+1. En el Workspace elegido, importar el proyecto como Gradle Project.
+2. Hacer `Next` a la pantalla de bienvenida, y escribir el *root* del proyecto. 
+
+Ej.: Project root directory = `/home/user/workspace/ATK`
+3. Hacer `Next` > `Next` hasta que Gradle descargue los paquetes y habilite el botón de `Finish`.
+4. Hacer click en `Finish`.
 
 ## Ejecución del proyecto (Eclipse IDE)
 
