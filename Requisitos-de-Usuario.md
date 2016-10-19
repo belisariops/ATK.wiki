@@ -55,17 +55,17 @@ nivel a medida que se avanza.
 10. Agregar funcionalidad del botón ”Options”, como manejo del sonido, brillo, windowed o full
 screen. 
 
-<h2>RU 011 - Mejorar Sistema de Guardado BFG</h2>  
+##RU 011: Mejorar Sistema de Guardado BFG
 
-*Descripción: Agregar botón de juego nuevo, y agregar N slots en la cantidad de saves disponibles, no cargar
+* Descripción: Agregar botón de juego nuevo, y agregar N slots en la cantidad de saves disponibles, no cargar
 archivos .sav corruptos. 
-*Fuente: Joaquin Torres.  
-*Prioridad: Crítica.  
-*Estabilidad: Intransable.  
-*Fecha Actualización: 10/19/2016 19:21:00.  
-*Incremento: 0.  
-*Tipo: Calidad.   
-*Tipo de usuario asociado: Usuario de la aplicación.  
+* Fuente: Joaquin Torres.  
+* Prioridad: Crítica.  
+* Estabilidad: Intransable.  
+* Fecha Actualización: 10/19/2016 19:21:00.  
+* Incremento: 0.  
+* Tipo: Calidad.   
+* Tipo de usuario asociado: Usuario de la aplicación.  
 
 *Requisitos de software asociado:  
   [RS 014:Agregar Boton de nuevo Juego](https://github.com/belisariops/ATK/issues/28)  
