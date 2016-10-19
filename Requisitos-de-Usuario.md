@@ -1,3 +1,38 @@
+## RU 001: Debilidad ataques
+* Descripcion: Los personajes seran afectados por debilidades y resistencia de ataques. El personaje tendra un tipo el cual se vera afetado por distintos tipos de ataques.  
+* Estabilidad: Intransable.
+* Fecha Actualización: 10/19/2016 18:55:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Usuario de la aplicación.
+
+* Requisitos de software asociado:
+
+   [RS 001: Agregar el tipo de cada pokemon](https://github.com/belisariops/ATK/issues/15)
+
+   [RS 002: Agregar tipo de cada ataque](https://github.com/belisariops/ATK/issues/16)
+
+   [RS 003: Cambiar formula de daño para que varie con el tipo del ataque y pokemon]
+(https://github.com/belisariops/ATK/issues/17)
+
+
+## RU 002: Nuevos ataques y personajes
+Descripcion: Se deben arreglar mas personajes y ataques al juego.  
+Estabilidad: Intransable.
+Fecha Actualización: 10/19/2016 19:10:00.
+Incremento: 0.
+Tipo: Fun.
+Tipo de usuario asociado: Usuario de la aplicación.
+
+Requisitos de software asociado:## RU 001: Debilidad ataques
+Descripcion: Los personajes seran afectados por debilidades y resistencia de ataques. El personaje tendra un tipo el cual se vera afetado por distintos tipos de ataques.  
+Estabilidad: Intransable.
+Fecha Actualización: 10/19/2016 18:55:00.
+Incremento: 0.
+Tipo: Funcional.
+Tipo de usuario asociado: Usuario de la aplicación.
+
+Requisitos de software asociado:
 1. Modificar los ataques para que sean afectados por debilidad o resistencia, y que utilicen las estadísticas de ataque y defensa especial para los ataques no físicos
 
 2. Agregar nuevos personajes y ataques
