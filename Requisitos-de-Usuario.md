@@ -67,6 +67,16 @@ screen.
 
    [RS 006: Solucionar Bug de desplazamiento con colisión de plataformas](https://github.com/belisariops/ATK/issues/20)
 
+##RU 010: Agregar botones "New Game" y "Load Game"
+* Descripcion: Se necesitan dos botones para tener la opcion de empezar un nuevo juego o cargar una partida anterior.
+* Fecha Actualización: 10/19/2016 19:34:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Usuario de la aplicacion.
+
+* Requisitos de software asociado:
+
+
 ##RU 011: Mejorar Sistema de Guardado BFG
 
 * Descripción: Agregar botón de juego nuevo, y agregar N slots en la cantidad de saves disponibles, no cargar
