@@ -70,5 +70,12 @@ Tipo de usuario asociado: Usuario de la aplicación.
 Requisitos de software asociado:  
 [RS 014:Agregar Boton de nuevo Juego](https://github.com/belisariops/ATK/issues/28)  
 
-12. A partir de un archivo cargar características de los personajes tales como estadísticas, imágenes,
-sonidos, animaciones(inicio-fin o secuencia de animación). 
+## RU 012: Cargar Características de Personajes
+* Descripcion: Agregar personajes en este momento es muy tedioso, por lo que se necesita facilitar el proceso de agregar personajes.
+* Fecha Actualización: 10/19/2016 19:21:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Desarrollador.
+
+* Requisitos de software asociado:
+   
