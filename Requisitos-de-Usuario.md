@@ -55,6 +55,18 @@ nivel a medida que se avanza.
 10. Agregar funcionalidad del botón ”Options”, como manejo del sonido, brillo, windowed o full
 screen. 
 
+## RU 007: Solucionar bug de desplazamiento
+* Descripcion: En algunas plataformas contiguas, el personaje es incapaz de seguir avanzando y es necesario saltar para continuar.
+* Estabilidad: Intransable.
+* Fecha Actualización: 19/10/2016 19:28:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Usuario de la aplicación.
+
+* Requisitos de software asociado:
+
+   [RS 006: Solucionar Bug de desplazamiento con colisión de plataformas](https://github.com/belisariops/ATK/issues/20)
+
 ##RU 011: Mejorar Sistema de Guardado BFG
 
 * Descripción: Agregar botón de juego nuevo, y agregar N slots en la cantidad de saves disponibles, no cargar
