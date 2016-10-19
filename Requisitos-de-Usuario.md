@@ -30,6 +30,20 @@
 
 [RS 004: Crear nuevas clases en paquete actor.friend] (https://github.com/belisariops/ATK/issues/18)
 
+## RU 005: Agregar habilidades especiales a personajes
+* Descripcion: Se desea agregar habilidades únicas a cada personaje. Por ejemplo, que un personaje tipo agua se mueva más rápido.
+* Fuente: Cliente.
+* Prioridad: Crítica.
+* Estabilidad: Intransable.
+* Fecha actualizacion: 10/19/2016 19:47:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Usuario de la aplicación.
+
+* Requisitos de software asociado:
+
+
+
 Requisitos de software asociado:
 1. Modificar los ataques para que sean afectados por debilidad o resistencia, y que utilicen las estadísticas de ataque y defensa especial para los ataques no físicos
 
