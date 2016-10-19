@@ -45,6 +45,7 @@
 
 
 Requisitos de software asociado:
+
 1. Modificar los ataques para que sean afectados por debilidad o resistencia, y que utilicen las estadísticas de ataque y defensa especial para los ataques no físicos
 
 2. Agregar nuevos personajes y ataques
