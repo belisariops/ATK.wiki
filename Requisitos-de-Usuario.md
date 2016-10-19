@@ -58,7 +58,7 @@ nivel a medida que se avanza.
 10. Agregar funcionalidad del botón ”Options”, como manejo del sonido, brillo, windowed o full
 screen. 
 
-<h2>RU24 - Mejorar Sistema de Guardado BFG</h2>  
+<h2>RU 011 - Mejorar Sistema de Guardado BFG</h2>  
 
 Descripción: Agregar botón de juego nuevo, y agregar N slots en la cantidad de saves disponibles, no cargar
 archivos .sav corruptos. 
