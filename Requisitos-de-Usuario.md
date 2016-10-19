@@ -1,5 +1,5 @@
 ## RU 001: Debilidad ataques
-* Descripcion: Los personajes seran afectados por debilidades y resistencia de ataques. El personaje tendra un tipo el cual se vera afetado por distintos tipos de ataques.  
+* Descripción: Los personajes seran afectados por debilidades y resistencia de ataques. El personaje tendra un tipo el cual se vera afetado por distintos tipos de ataques.  
 * Estabilidad: Intransable.
 * Fecha Actualización: 10/19/2016 18:55:00.
 * Incremento: 0.
@@ -17,7 +17,7 @@
 
 
 ## RU 002: Nuevos ataques y personajes
-* Descripcion: Se deben arreglar mas personajes y ataques al juego.  
+* Descripción: Se deben arreglar mas personajes y ataques al juego.  
 * Estabilidad: Intransable.
 * Fecha Actualización: 10/19/2016 19:10:00.
 * Incremento: 0.
@@ -31,7 +31,7 @@
 [RS 004: Crear nuevas clases en paquete actor.friend] (https://github.com/belisariops/ATK/issues/18)
 
 ## RU 005: Agregar habilidades especiales a personajes
-* Descripcion: Se desea agregar habilidades únicas a cada personaje. Por ejemplo, que un personaje tipo agua se mueva más rápido.
+* Descripción: Se desea agregar habilidades únicas a cada personaje. Por ejemplo, que un personaje tipo agua se mueva más rápido.
 * Fuente: Cliente.
 * Prioridad: Crítica.
 * Estabilidad: Intransable.
@@ -71,7 +71,7 @@ nivel a medida que se avanza.
 screen. 
 
 ## RU 007: Solucionar bug de desplazamiento
-* Descripcion: En algunas plataformas contiguas, el personaje es incapaz de seguir avanzando y es necesario saltar para continuar.
+* Descripción: En algunas plataformas contiguas, el personaje es incapaz de seguir avanzando y es necesario saltar para continuar.
 * Estabilidad: Intransable.
 * Fecha Actualización: 19/10/2016 19:28:00.
 * Incremento: 0.
@@ -83,7 +83,7 @@ screen.
    [RS 006: Solucionar Bug de desplazamiento con colisión de plataformas](https://github.com/belisariops/ATK/issues/20)
 
 ##RU 010: Agregar botones "New Game" y "Load Game"
-* Descripcion: Se necesitan dos botones para tener la opcion de empezar un nuevo juego o cargar una partida anterior.
+* Descripción: Se necesitan dos botones para tener la opcion de empezar un nuevo juego o cargar una partida anterior.
 * Fecha Actualización: 10/19/2016 19:34:00.
 * Incremento: 0.
 * Tipo: Funcional.
@@ -108,7 +108,7 @@ archivos .sav corruptos.
   [RS 014:Agregar Boton de nuevo Juego](https://github.com/belisariops/ATK/issues/28)  
 
 ## RU 012: Cargar Características de Personajes
-* Descripcion: Agregar personajes en este momento es muy tedioso, por lo que se necesita facilitar el proceso de agregar personajes.
+* Descripción: Agregar personajes en este momento es muy tedioso, por lo que se necesita facilitar el proceso de agregar personajes.
 * Fecha Actualización: 10/19/2016 19:21:00.
 * Incremento: 0.
 * Tipo: Funcional.
