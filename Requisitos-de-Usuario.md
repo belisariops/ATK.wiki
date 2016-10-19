@@ -57,18 +57,18 @@ screen.
 
 <h2>RU 011 - Mejorar Sistema de Guardado BFG</h2>  
 
-Descripción: Agregar botón de juego nuevo, y agregar N slots en la cantidad de saves disponibles, no cargar
+*Descripción: Agregar botón de juego nuevo, y agregar N slots en la cantidad de saves disponibles, no cargar
 archivos .sav corruptos. 
-Fuente: Joaquin Torres.  
-Prioridad: Crítica.  
-Estabilidad: Intransable.  
-Fecha Actualización: 10/19/2016 19:21:00.  
-Incremento: 0.  
-Tipo: Calidad.   
-Tipo de usuario asociado: Usuario de la aplicación.  
+*Fuente: Joaquin Torres.  
+*Prioridad: Crítica.  
+*Estabilidad: Intransable.  
+*Fecha Actualización: 10/19/2016 19:21:00.  
+*Incremento: 0.  
+*Tipo: Calidad.   
+*Tipo de usuario asociado: Usuario de la aplicación.  
 
-Requisitos de software asociado:  
-[RS 014:Agregar Boton de nuevo Juego](https://github.com/belisariops/ATK/issues/28)  
+*Requisitos de software asociado:  
+  [RS 014:Agregar Boton de nuevo Juego](https://github.com/belisariops/ATK/issues/28)  
 
 ## RU 012: Cargar Características de Personajes
 * Descripcion: Agregar personajes en este momento es muy tedioso, por lo que se necesita facilitar el proceso de agregar personajes.
