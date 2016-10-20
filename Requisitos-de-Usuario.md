@@ -43,6 +43,18 @@
 
 * Requisitos de software asociado:
 
+## RU 004: Clima
+* Descripción: Agregar sistema de climas para algunos niveles, los cuales afectaran a los personajes dependiendo de su tipo (del clima y personaje). 
+* Fuente: Clientes. 
+* Estabilidad: Intransable.
+* Fecha Actualización: 10/20/2016 16:48:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Usuario de la aplicación.
+
+* Requisitos de software asociado:
+
+
 
 ## RU 005: Agregar habilidades especiales a personajes
 * Descripción: Se desea agregar habilidades únicas a cada personaje. Por ejemplo, que un personaje tipo agua se mueva más rápido.
