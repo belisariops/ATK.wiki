@@ -155,5 +155,4 @@ archivos .sav corruptos.
    
 
 
-Requisitos de software asociado:
 
