@@ -32,6 +32,17 @@
 
 [RS 004: Crear nuevas clases en paquete actor.friend] (https://github.com/belisariops/ATK/issues/18)
 
+## RU 003: Crear almacenamiento personajes
+* Descripción: En este momento solo se permite tener un equipo de cuatro personajes, se quiere crear un sistema que almacene mas que esta cantidad. Al atrapar a un quinto personaje, éste debe irse a un sistema de almacenamienpto llamado "PC", el cual pordra ser accedido en la pantalla donde se ven los mapas. Al escoger un personaje de la "PC" se reemplazara con alguno de los cuatro personajes que se posee. 
+* Fuente: Clientes. 
+* Estabilidad: Intransable.
+* Fecha Actualización: 10/20/2016 16:28:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Usuario de la aplicación.
+
+* Requisitos de software asociado:
+
 
 ## RU 005: Agregar habilidades especiales a personajes
 * Descripción: Se desea agregar habilidades únicas a cada personaje. Por ejemplo, que un personaje tipo agua se mueva más rápido.
