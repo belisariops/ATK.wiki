@@ -96,6 +96,18 @@
 
    [RS 006: Solucionar Bug de desplazamiento con colisión de plataformas](https://github.com/belisariops/ATK/issues/20)
 
+##RU 008: Modo survival
+* Descripción: El modo survival es un modo de juego en el cual se debe sobrevivir la mayor cantidad de tiempo mientras hordas de enemigos intentan matar al jugador.
+* Fecha Actualización: 10/20/2016 16:54:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Usuario de la aplicacion.
+
+* Requisitos de software asociado:
+
+
+
+
 ##RU 010: Agregar botones "New Game" y "Load Game"
 * Descripción: Se necesitan dos botones para tener la opcion de empezar un nuevo juego o cargar una partida anterior.
 * Fecha Actualización: 10/19/2016 19:34:00.
