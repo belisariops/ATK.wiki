@@ -141,7 +141,7 @@ archivos .sav corruptos.
 * Tipo: Calidad.   
 * Tipo de usuario asociado: Usuario de la aplicación.  
 
-*Requisitos de software asociado:  
+* Requisitos de software asociado:  
   [RS 014:Agregar Boton de nuevo Juego](https://github.com/belisariops/ATK/issues/28)  
 
 ## RU 012: Cargar Características de Personajes
