@@ -105,6 +105,17 @@
 
 * Requisitos de software asociado:
 
+##RU 009: Efectos de sonido
+* Descripción: El jugador y los enemigos producen sonidos con ciertos eventos (ej: saltar, atacar o morir). Tambien hay musica en menus y durante el juego.
+* Fecha Actualización: 10/20/2016 16:58:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Usuario de la aplicacion.
+
+* Requisitos de software asociado:
+
+
+
 
 
 
