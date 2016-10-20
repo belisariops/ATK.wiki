@@ -23,7 +23,7 @@
 * Estabilidad: Intransable.
 * Fecha Actualización: 10/19/2016 19:10:00.
 * Incremento: 0.
-* Tipo: Fun.
+* Tipo: Funcional.
 * Tipo de usuario asociado: Usuario de la aplicación.
 
 * Requisitos de software asociado:
