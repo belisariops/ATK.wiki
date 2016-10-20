@@ -153,6 +153,16 @@ archivos .sav corruptos.
 
 * Requisitos de software asociado:
    
+## RU 013: Implementar opciones
+* Descripción: El botón de opciones no tiene utilidad, por lo que se pide agregar opciones para modificar brillo, volumen y estado de la ventana.
+* Fuente: Joaquin Torres.  
+* Prioridad: Crítica.  
+* Estabilidad: Intransable.  
+* Fecha Actualización: 10/19/2016 19:21:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Desarrollador.
 
+* Requisitos de software asociado:
 
-
+   [RS 013: Crear menu de opciones](https://github.com/belisariops/ATK/issues/27)
