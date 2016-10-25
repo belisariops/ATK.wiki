@@ -129,6 +129,11 @@
 * Requisitos de software asociado:
 
 
+[RS 012: Botones pantalla principal](https://github.com/belisariops/ATK/issues/26)
+
+[RS 014: Menu cargar juego](https://github.com/belisariops/ATK/issues/28)
+
+
 ##RU 011: Mejorar Sistema de Guardado BFG
 
 * Descripción: Agregar botón de juego nuevo, y agregar N slots en la cantidad de saves disponibles, no cargar
