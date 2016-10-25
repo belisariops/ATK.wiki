@@ -28,9 +28,9 @@
 
 * Requisitos de software asociado:
 
-[RS 005: Agregar nuevos Pokemon a la lista de Enemies](https://github.com/belisariops/ATK/issues/19)
+   [RS 005: Agregar nuevos Pokemon a la lista de Enemies](https://github.com/belisariops/ATK/issues/19)
 
-[RS 004: Crear nuevas clases en paquete actor.friend] (https://github.com/belisariops/ATK/issues/18)
+   [RS 004: Crear nuevas clases en paquete actor.friend] (https://github.com/belisariops/ATK/issues/18)
 
 ## RU 003: Crear almacenamiento personajes
 * Descripción: En este momento solo se permite tener un equipo de cuatro personajes, se quiere crear un sistema que almacene mas que esta cantidad. Al atrapar a un quinto personaje, éste debe irse a un sistema de almacenamienpto llamado "PC", el cual pordra ser accedido en la pantalla donde se ven los mapas. Al escoger un personaje de la "PC" se reemplazara con alguno de los cuatro personajes que se posee. 
@@ -105,7 +105,7 @@
 
 * Requisitos de software asociado:
 
-##RU 009: Efectos de sonido
+   ##RU 009: Efectos de sonido
 * Descripción: El jugador y los enemigos producen sonidos con ciertos eventos (ej: saltar, atacar o morir). Tambien hay musica en menus y durante el juego.
 * Fecha Actualización: 10/20/2016 16:58:00.
 * Incremento: 0.
@@ -121,7 +121,7 @@
 
 ##RU 010: Agregar botones "New Game" y "Load Game"
 * Descripción: Se necesitan dos botones para tener la opcion de empezar un nuevo juego o cargar una partida anterior.
-* Fecha Actualización: 10/19/2016 19:34:00.
+* Fecha Actualización: 25/19/2016 17:40:00.
 * Incremento: 0.
 * Tipo: Funcional.
 * Tipo de usuario asociado: Usuario de la aplicacion.
@@ -129,9 +129,9 @@
 * Requisitos de software asociado:
 
 
-[RS 012: Botones pantalla principal](https://github.com/belisariops/ATK/issues/26)
+   [RS 012: Botones pantalla principal](https://github.com/belisariops/ATK/issues/26)
 
-[RS 014: Menu cargar juego](https://github.com/belisariops/ATK/issues/28)
+   [RS 014: Menu cargar juego](https://github.com/belisariops/ATK/issues/28)
 
 
 ##RU 011: Mejorar Sistema de Guardado BFG
