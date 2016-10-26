@@ -147,7 +147,9 @@ archivos .sav corruptos.
 * Tipo de usuario asociado: Usuario de la aplicación.  
 
 * Requisitos de software asociado:  
-  [RS 014:Agregar Boton de nuevo Juego](https://github.com/belisariops/ATK/issues/28)  
+  [RS 014: Agregar Boton de nuevo Juego](https://github.com/belisariops/ATK/issues/28)
+
+  [RS 022: Saves corruptos](https://github.com/belisariops/ATK/issues/38)
 
 ## RU 012: Cargar Características de Personajes
 * Descripción: Agregar personajes en este momento es muy tedioso, por lo que se necesita facilitar el proceso de agregar personajes.
