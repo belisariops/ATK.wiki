@@ -32,6 +32,8 @@
 
    [RS 004: Crear nuevas clases en paquete actor.friend] (https://github.com/belisariops/ATK/issues/18)
 
+   [RS 007: Nuevos Ataques] (https://github.com/belisariops/ATK/issues/21)
+
 ## RU 003: Crear almacenamiento personajes
 * Descripción: En este momento solo se permite tener un equipo de cuatro personajes, se quiere crear un sistema que almacene mas que esta cantidad. Al atrapar a un quinto personaje, éste debe irse a un sistema de almacenamienpto llamado "PC", el cual pordra ser accedido en la pantalla donde se ven los mapas. Al escoger un personaje de la "PC" se reemplazara con alguno de los cuatro personajes que se posee. 
 * Fuente: Clientes. 
