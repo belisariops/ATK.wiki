@@ -49,12 +49,13 @@
 * Descripción: Agregar sistema de climas para algunos niveles, los cuales afectaran a los personajes dependiendo de su tipo (del clima y personaje). 
 * Fuente: Clientes. 
 * Estabilidad: Intransable.
-* Fecha Actualización: 10/20/2016 16:48:00.
+* Fecha Actualización: 10/27/2016 18:15:00.
 * Incremento: 0.
 * Tipo: Funcional.
 * Tipo de usuario asociado: Usuario de la aplicación.
 
 * Requisitos de software asociado:
+[RS008 : Clima](https://github.com/belisariops/ATK/issues/22)
 
 
 
