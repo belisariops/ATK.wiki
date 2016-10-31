@@ -43,6 +43,8 @@
 
 * Requisitos de software asociado:
 
+   [RS 009: PC](https://github.com/belisariops/ATK/issues/23)
+
 ## RU 004: Clima
 * Descripción: Agregar sistema de climas para algunos niveles, los cuales afectaran a los personajes dependiendo de su tipo (del clima y personaje). 
 * Fuente: Clientes. 
