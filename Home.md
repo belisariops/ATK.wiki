@@ -1,18 +1,16 @@
-Bienvenidos/as al proyecto ATK!
-
-
-En estos momentos la Wiki está en *construcción*, pero se espera que las páginas "Deployment Proyecto" y "Comandos Básicos Git" estén lo suficientemente inteligibles como para poder hacer *deployment* y colaboración en el proyecto.
-
-Si hay confusión, spamear el Telegram indicando qué falló, para arreglar la wiki.
-
-**TODO** Agregar imágenes.
-
 # Sobre ATK
-**TODO** Explicación bonita del juego
-
+**TODO** Agregar screenshot inicio
+ATK es un juego inspirado en la dinámica de colección y progreso de Pokémon y los juegos de plataforma como Mario. El juego es soportado por computadores y dispositivos móviles con Android.
+Además del juego principal con etapas, también dispone de un minijuego y distintas configuraciones.
+**TODO** Agregar imagen mapa, minijuego y screenshot del juego principal
+Implementado a principios del 2016, usa Box2D con LibGDX integrados en [Gradle] (https://gradle.org/).
+![Gradle](https://gradle.org/wp-content/uploads/2016/07/Gradle.svg)
 # Bienvenido a ATK
-**TODO** Invitación y redireccion a Deployments blah
+El progreso no tiene límites y las nuevas ideas tampoco, si deseas ser parte de este proyecto ya sea con nuevas ideas, desarrollo o simplemente quieres echarle un vistazo puedes descargar el proyecto y seguir esta [guía de instalación](https://github.com/belisariops/ATK/wiki/Deployment-Proyecto) del proyecto.
+Si es tu primera vez participando en un proyecto Git, puedes dirigirte a los [comandos básicos] (https://github.com/belisariops/ATK/wiki/Comandos-B%C3%A1sicos-Git).
 
 # Aún quedan cosas por mejorar
-**TODO** Redirección a requisitos de usuario e issues
+Como ya hemos dicho, aún hay cosas que hacer y las que tenemos en prioridad las puedes ver en la sección [Requisitos de Usuario] (https://github.com/belisariops/ATK/wiki/Requisitos-de-Usuario) de la Wiki, o para una explicación más técnica revisar las [Issues] (https://github.com/belisariops/ATK/issues) del proyecto. 
 
+
+_Si hay confusión, spamear el Telegram indicando qué falló, para arreglar la wiki._
