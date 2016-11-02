@@ -7,4 +7,12 @@ Si hay confusión, spamear el Telegram indicando qué falló, para arreglar la w
 
 **TODO** Agregar imágenes.
 
-**TODO** Agregar texto de invitación al proyecto.
+# Sobre ATK
+**TODO** Explicación bonita del juego
+
+# Bienvenido a ATK
+**TODO** Invitación y redireccion a Deployments blah
+
+# Aún quedan cosas por mejorar
+**TODO** Redirección a requisitos de usuario e issues
+
