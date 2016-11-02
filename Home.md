@@ -4,6 +4,7 @@
 ATK es un juego inspirado en la dinámica de colección y progreso de Pokémon y los juegos de plataforma como Mario. El juego es soportado por computadores y dispositivos móviles con Android.
 
 Además del juego principal con etapas, también dispone de un minijuego y distintas configuraciones.
+
 ![Mapa de etapas](https://s12.postimg.org/nse9lw8a1/ATK002.jpg)   ![Screenshot juego](https://s12.postimg.org/r0iqyxujt/ATK003.jpg)  ![Screenshot de Minijuego 'Pikachu'](https://s12.postimg.org/40c3mlwq1/ATK004.jpg)
 
 Implementado a principios del 2016, usa Box2D con LibGDX integrados en [Gradle] (https://gradle.org/).
