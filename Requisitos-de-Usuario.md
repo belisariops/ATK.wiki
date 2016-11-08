@@ -110,7 +110,7 @@
 
 * Requisitos de software asociado:
 
-   ##RU 009: Efectos de sonido
+##RU 009: Efectos de sonido
 * Descripción: El jugador y los enemigos producen sonidos con ciertos eventos (ej: saltar, atacar o morir). Tambien hay musica en menus y durante el juego.
 * Fecha Actualización: 10/20/2016 16:58:00.
 * Incremento: 0.
@@ -178,3 +178,17 @@ archivos .sav corruptos.
 * Requisitos de software asociado:
 
    [RS 013: Crear menu de opciones](https://github.com/belisariops/ATK/issues/27)
+
+## RU 014: Agregar cooldown a los ataques
+* Descripción: Los ataques actualmente se pueden utilizar indiscriminadamente. Se pide agregar un tiempo de espera entre cada ataque.
+* Fuente: Joaquin Torres.  
+* Prioridad: Crítica.  
+* Estabilidad: Intransable.  
+* Fecha Actualización: 11/08/2016 15:27:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Desarrollador.
+
+* Requisitos de software asociado:
+
+   [RS 025: Cooldown para habilidades](https://github.com/belisariops/ATK/issues/49)
