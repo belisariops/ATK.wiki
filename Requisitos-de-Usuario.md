@@ -102,7 +102,7 @@
    [RS 006: Solucionar Bug de desplazamiento con colisión de plataformas](https://github.com/belisariops/ATK/issues/20)
 
 ##RU 008: Modo survival
-* Descripción: El modo survival es un modo de juego en el cual se debe sobrevivir la mayor cantidad de tiempo mientras hordas de enemigos intentan matar al jugador.
+* Descripción: El modo survival es un modo de juego en el cual el personaje debe avanzar verticalmente y alcanzar la mayor altura posible, sin salir de la pantalla (si sale de pantalla el personaje muere)
 * Fecha Actualización: 10/20/2016 16:54:00.
 * Incremento: 0.
 * Tipo: Funcional.
