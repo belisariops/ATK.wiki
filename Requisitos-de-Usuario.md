@@ -103,7 +103,7 @@
 
 ##RU 008: Modo survival
 * Descripción: El modo survival es un modo de juego en el cual el personaje debe avanzar verticalmente y alcanzar la mayor altura posible, sin salir de la pantalla (si sale de pantalla el personaje muere)
-* Fecha Actualización: 10/20/2016 16:54:00.
+* Fecha Actualización: 11/17/2016 16:54:00.
 * Incremento: 0.
 * Tipo: Funcional.
 * Tipo de usuario asociado: Usuario de la aplicacion.
