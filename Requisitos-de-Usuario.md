@@ -170,8 +170,8 @@ archivos .sav corruptos.
 * Fuente: Joaquin Torres.  
 * Prioridad: Crítica.  
 * Estabilidad: Intransable.  
-* Fecha Actualización: 10/19/2016 19:21:00.
-* Incremento: 0.
+* Fecha Actualización: 10/11/2016 17:51:00.
+* Incremento: 1.
 * Tipo: Funcional.
 * Tipo de usuario asociado: Desarrollador.
 
@@ -188,6 +188,20 @@ archivos .sav corruptos.
 * Incremento: 0.
 * Tipo: Funcional.
 * Tipo de usuario asociado: Desarrollador.
+
+* Requisitos de software asociado:
+
+   [RS 025: Cooldown para habilidades](https://github.com/belisariops/ATK/issues/49)
+
+## RU 015: Botones de retorno a menú principal
+* Descripción: En el juego casi no hay forma de retornar al menú principal sin tener que cerrar el juego. Se pide implementar botones de retorno.
+* Fuente: Joaquin Torres.  
+* Prioridad: Crítica.
+* Estabilidad: Intransable.
+* Fecha Actualización: 01/12/2016 16:58:00.
+* Incremento: 0.
+* Tipo: Funcional.
+* Tipo de usuario asociado: Usuario de la aplicación.
 
 * Requisitos de software asociado:
 
