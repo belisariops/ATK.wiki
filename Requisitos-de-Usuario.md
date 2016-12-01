@@ -205,4 +205,4 @@ archivos .sav corruptos.
 
 * Requisitos de software asociado:
 
-   [RS 025: Cooldown para habilidades](https://github.com/belisariops/ATK/issues/49)
+   [RS 037: Botones de regreso a menú](https://github.com/belisariops/ATK/issues/94)
