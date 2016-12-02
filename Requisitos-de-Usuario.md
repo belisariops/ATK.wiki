@@ -205,4 +205,4 @@ archivos .sav corruptos.
 
 * Requisitos de software asociado:
 
-   [RS 037: Botones de regreso a menú](https://github.com/belisariops/ATK/issues/94)
+   [RS 038: Botones de regreso a menú](https://github.com/belisariops/ATK/issues/94)
