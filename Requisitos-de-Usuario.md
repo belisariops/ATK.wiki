@@ -58,6 +58,7 @@
 
 * Requisitos de software asociado:
 [RS008 : Clima](https://github.com/belisariops/ATK/issues/22)
+[RS041 : Animaciones para Clima ](https://github.com/belisariops/ATK/issues/113)
 
 
 
